@@ -1,0 +1,218 @@
+[
+    {
+        "start":  0.69,
+        "end":  1.23,
+        "text":  " 기어를",
+        "probability":  0.974609375
+    },
+    {
+        "start":  1.23,
+        "end":  1.59,
+        "text":  " 내릴",
+        "probability":  0.9931640625
+    },
+    {
+        "start":  1.59,
+        "end":  1.71,
+        "text":  " 때",
+        "probability":  0.9990234375
+    },
+    {
+        "start":  1.71,
+        "end":  2.01,
+        "text":  " 엔진",
+        "probability":  0.9983723958333334
+    },
+    {
+        "start":  2.01,
+        "end":  2.35,
+        "text":  " 소리가",
+        "probability":  0.98974609375
+    },
+    {
+        "start":  2.35,
+        "end":  2.47,
+        "text":  " 왜",
+        "probability":  0.99951171875
+    },
+    {
+        "start":  2.47,
+        "end":  3.13,
+        "text":  " 달라질까요?",
+        "probability":  0.9899088541666666
+    },
+    {
+        "start":  6.14,
+        "end":  6.54,
+        "text":  " 같은",
+        "probability":  0.99755859375
+    },
+    {
+        "start":  6.54,
+        "end":  7.2,
+        "text":  " 속도에서도",
+        "probability":  0.9986979166666666
+    },
+    {
+        "start":  7.2,
+        "end":  7.7,
+        "text":  " 낮은",
+        "probability":  0.995849609375
+    },
+    {
+        "start":  7.7,
+        "end":  8.0,
+        "text":  " 기어는",
+        "probability":  0.998046875
+    },
+    {
+        "start":  8.0,
+        "end":  8.26,
+        "text":  " 더",
+        "probability":  0.9990234375
+    },
+    {
+        "start":  8.26,
+        "end":  8.66,
+        "text":  " 높은",
+        "probability":  1.0
+    },
+    {
+        "start":  8.66,
+        "end":  9.06,
+        "text":  " 회전수를",
+        "probability":  0.98779296875
+    },
+    {
+        "start":  9.06,
+        "end":  9.54,
+        "text":  " 씁니다.",
+        "probability":  0.9982096354166666
+    },
+    {
+        "start":  12.01,
+        "end":  12.81,
+        "text":  " 회전수를",
+        "probability":  0.994140625
+    },
+    {
+        "start":  12.81,
+        "end":  13.15,
+        "text":  " 미리",
+        "probability":  0.999267578125
+    },
+    {
+        "start":  13.15,
+        "end":  13.47,
+        "text":  " 맞추는",
+        "probability":  0.9894205729166666
+    },
+    {
+        "start":  13.47,
+        "end":  13.71,
+        "text":  " 걸",
+        "probability":  0.958984375
+    },
+    {
+        "start":  13.71,
+        "end":  14.07,
+        "text":  " 레브",
+        "probability":  0.626220703125
+    },
+    {
+        "start":  14.07,
+        "end":  14.51,
+        "text":  " 매칭이라고",
+        "probability":  0.99755859375
+    },
+    {
+        "start":  14.51,
+        "end":  14.81,
+        "text":  " 해요.",
+        "probability":  0.9970703125
+    },
+    {
+        "start":  18.03,
+        "end":  18.83,
+        "text":  " 그래프에",
+        "probability":  0.880859375
+    },
+    {
+        "start":  18.83,
+        "end":  19.23,
+        "text":  " 빨간",
+        "probability":  0.999755859375
+    },
+    {
+        "start":  19.23,
+        "end":  19.51,
+        "text":  " 점이",
+        "probability":  0.998779296875
+    },
+    {
+        "start":  19.51,
+        "end":  19.93,
+        "text":  " 올라가는",
+        "probability":  0.998779296875
+    },
+    {
+        "start":  19.93,
+        "end":  20.43,
+        "text":  " 순간을",
+        "probability":  0.99951171875
+    },
+    {
+        "start":  20.43,
+        "end":  20.65,
+        "text":  " 보세요.",
+        "probability":  0.9990234375
+    },
+    {
+        "start":  24.07,
+        "end":  24.47,
+        "text":  " 지금",
+        "probability":  0.99951171875
+    },
+    {
+        "start":  24.47,
+        "end":  24.93,
+        "text":  " 보시는",
+        "probability":  0.99951171875
+    },
+    {
+        "start":  24.93,
+        "end":  25.49,
+        "text":  " 곡선은",
+        "probability":  0.9993489583333334
+    },
+    {
+        "start":  25.49,
+        "end":  25.93,
+        "text":  " 실제",
+        "probability":  0.999755859375
+    },
+    {
+        "start":  25.93,
+        "end":  26.59,
+        "text":  " 계측값이",
+        "probability":  0.8985188802083334
+    },
+    {
+        "start":  26.59,
+        "end":  26.81,
+        "text":  " 아닌",
+        "probability":  0.99951171875
+    },
+    {
+        "start":  26.81,
+        "end":  27.45,
+        "text":  " 설명용",
+        "probability":  0.98974609375
+    },
+    {
+        "start":  27.45,
+        "end":  27.93,
+        "text":  " 예시입니다.",
+        "probability":  0.9988606770833334
+    }
+]

@@ -1,0 +1,143 @@
+{
+  "title": "레브매칭 | 기어를 내리면 회전수는?",
+  "width": 3840,
+  "height": 2160,
+  "fps": {
+    "num": 60,
+    "den": 1
+  },
+  "frames": 1800,
+  "captions": "captions/corrected.srt",
+  "tracks": [
+    {
+      "name": "회전수 그래프",
+      "type": "video",
+      "clips": [
+        {
+          "file": "media/chart-motion.mp4",
+          "at": 0,
+          "frames": 1800
+        }
+      ]
+    },
+    {
+      "name": "설명 배경",
+      "type": "video",
+      "clips": [
+        {
+          "color": "#101820",
+          "at": 0,
+          "frames": 660
+        }
+      ]
+    },
+    {
+      "name": "Blender · 기어 쌍",
+      "type": "video",
+      "clips": [
+        {
+          "file": "media/gears.png",
+          "at": 0,
+          "frames": 330
+        }
+      ]
+    },
+    {
+      "name": "Three.js · 다른 시점",
+      "type": "video",
+      "clips": [
+        {
+          "file": "media/gears-web.png",
+          "at": 330,
+          "frames": 330
+        }
+      ]
+    },
+    {
+      "name": "장면 제목",
+      "type": "text",
+      "clips": [
+        {
+          "text": "기어를 내리면 회전수는?",
+          "position": [
+            240,
+            370
+          ],
+          "size": 105,
+          "at": 0,
+          "frames": 1800
+        }
+      ]
+    },
+    {
+      "name": "설명용 그래픽 표기",
+      "type": "text",
+      "clips": [
+        {
+          "text": "기어 쌍  /  설명용 모형",
+          "position": [
+            250,
+            510
+          ],
+          "size": 54,
+          "at": 0,
+          "frames": 660
+        },
+        {
+          "text": "회전수 변화  /  설명용 예시",
+          "position": [
+            250,
+            510
+          ],
+          "size": 54,
+          "at": 660,
+          "frames": 1140
+        }
+      ]
+    },
+    {
+      "name": "채널 로고",
+      "type": "video",
+      "clips": [
+        {
+          "file": "media/logo.png",
+          "at": 0,
+          "frames": 1800
+        }
+      ]
+    },
+    {
+      "name": "배경 간판 · 로고",
+      "type": "video",
+      "clips": [
+        {
+          "file": "media/sign-logo.png",
+          "at": 0,
+          "frames": 1800
+        }
+      ]
+    },
+    {
+      "name": "배경 간판 · 광고",
+      "type": "video",
+      "clips": [
+        {
+          "file": "media/sign-hire.png",
+          "at": 0,
+          "frames": 1800
+        }
+      ]
+    },
+    {
+      "name": "한국어 내레이션",
+      "type": "audio",
+      "clips": [
+        {
+          "file": "media/narration.wav",
+          "at": 0,
+          "frames": 1800
+        }
+      ]
+    }
+  ]
+}

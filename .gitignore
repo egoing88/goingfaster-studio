@@ -1,0 +1,12 @@
+node_modules/
+.tools/
+.assemble-*/
+.venv/
+work/
+__pycache__/
+*.blend1
+.env
+.env.*
+*.log
+Thumbs.db
+
