@@ -1,5 +1,9 @@
 # Going Faster Studio
 
+Built by an automotive YouTuber. Explore a real 30-second heel-and-toe lesson, inspect the footwork in 3D, and edit the Korean captions, pedal animation, gauges and sound on separate FilmCraft tracks. The Windows toolkit also includes episode planning, Blender sources, a Three.js viewer and local transcription. Code is MIT licensed. [Sample media terms](NOTICE.md) apply separately.
+
+[Windows kit · 전체 ZIP](https://github.com/egoing88/goingfaster-studio/releases/download/v0.2.0/goingfaster-studio-v0.2.0.zip) · [Offline 3D · 다운로드 후 브라우저에서 열기](https://github.com/egoing88/goingfaster-studio/releases/download/v0.2.0/goingfaster-heel-toe-3d.html) · [4K MP4](https://github.com/egoing88/goingfaster-studio/releases/download/v0.2.0/preview.mp4)
+
 **브레이크를 밟은 채 어떻게 액셀까지 밟을까?** 고잉패스터가 만든 〈힐앤토, 왜 해야 할까?〉의 30초를 직접 편집해 보세요. 해설이 나오는 순간에 오른발을 다른 각도로 돌려 보고, 자막을 고치고, 기어 레버만 화면에서 빼 볼 수 있습니다.
 
 [30초 영상](examples/heel-toe/preview.mp4) · [대본과 장면 구성](examples/heel-toe/plan.md) · [교정 전후 비교](examples/heel-toe/captions/edits.json) · [사용 범위](NOTICE.md)
