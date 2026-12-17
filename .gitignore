@@ -9,4 +9,8 @@ __pycache__/
 .env.*
 *.log
 Thumbs.db
+examples/heel-toe/blender/cache/
+examples/heel-toe/blender/Revision/
+examples/heel-toe/blender/render_*.mp4
+**/Auto-Save/
 

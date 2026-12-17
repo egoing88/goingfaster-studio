@@ -1,7 +1,30 @@
 <!doctype html>
-<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>변속기 기어 쌍 | Going Faster Studio</title>
-<style>*{box-sizing:border-box}body{margin:0;background:#101820;color:#eee;font:16px system-ui}canvas{display:block;width:100vw;height:100vh}aside{position:fixed;left:1.5rem;bottom:1rem;padding:.75rem;background:#101820dd}button{font:inherit;cursor:pointer}body.capture aside{display:none}</style>
+<html lang="ko">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D 설명 모형 | Going Faster Studio</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 42%,#283643,#0c121b 75%);color:#eaf1f6;font:15px system-ui}
+canvas{display:block;width:100vw;height:100dvh;touch-action:none}
+aside{position:fixed;left:50%;transform:translateX(-50%);bottom:1.25rem;width:min(94vw,640px);padding:1rem 1.25rem;border:1px solid #ffffff28;border-radius:15px;background:#111a25ed}
+header,section:not([hidden]){display:flex;gap:12px;align-items:center}
+strong{font-size:1.1rem;flex:1}
+section{margin-top:.9rem}
+button{font:inherit;font-weight:600;cursor:pointer;color:inherit;background:#ffffff14;border:0;padding:.45rem .7rem;border-radius:7px}
+button:hover{background:#ffffff27}
+#play{color:#101820;background:#80e3d1;min-width:5em}
+input{min-width:60px;flex:1;accent-color:#80e3d1;cursor:pointer}
+output{font-variant-numeric:tabular-nums}
+small{color:#b1c5d4}
+body.capture{background:#101820}
+body.capture aside{display:none}
+@media(max-width:550px){aside{padding:.75rem}small{display:none}strong{font-size:1rem}section:not([hidden]){gap:6px}}
+</style>
 <script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
-<canvas aria-label="변속기 기어 쌍 3D 설명 모형"></canvas><aside><strong>변속기 기어 쌍</strong> · 설명용 모형<br>드래그로 회전 · 휠로 확대 <button id="reset">시점 초기화</button> <span id="status" role="status">모델 여는 중</span></aside>
+<canvas aria-label="3D 설명 모형"></canvas>
+<aside>
+<header><strong id="title">Going Faster Studio</strong><small>드래그로 회전 · 휠로 확대</small><button id="reset">시점 초기화</button></header>
+<section hidden><button id="play">재생</button><input type="range" step="1" min="0" aria-label="오른발 동작 프레임"><output></output></section>
+<span id="status" role="status">모형을 여는 중입니다.</span>
+</aside>
 <script type="module" src="/viewer.js"></script></html>

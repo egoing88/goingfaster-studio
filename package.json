@@ -1,7 +1,7 @@
 {
   "name": "goingfaster-studio",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "description": "자동차 유튜버의 기획, 3D 설명 장면, 한국어 자막, FilmCraft 편집 워크플로",
   "engines": {

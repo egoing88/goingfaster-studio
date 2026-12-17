@@ -25,7 +25,7 @@ export async function serve(model,port=0){
     return {server,url:'http://127.0.0.1:'+server.address().port};
 }
 if(process.argv[1] && pathToFileURL(resolve(process.argv[1])).href===import.meta.url){
-    const model=process.argv.slice(2).find(arg=>arg!=='--open')??resolve(root,'examples/rev-match/media/gears.glb');
+    const model=process.argv.slice(2).find(arg=>arg!=='--open')??resolve(root,'examples/heel-toe/blender/pedals.glb');
     const {url}=await serve(model);
     console.log(url+'  (Ctrl+C to stop)');
     if(process.argv.includes('--open') && process.platform==='win32')spawn('explorer.exe',[url],{windowsHide:true});

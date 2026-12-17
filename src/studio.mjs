@@ -4,7 +4,6 @@ import {resolve,join,dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {assemble} from './episode.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
-const sample=join(root,'examples/rev-match');
 const [command,...args]=process.argv.slice(2);
 const local=process.env.LOCALAPPDATA??'';
 const options=[process.env.FILMCRAFT_CLI,join(root,'.tools/filmcraft/filmcraft-cli.exe'),join(local,'Programs/ArtCraft/FilmCraft/filmcraft-cli.exe'),join(process.env.ProgramFiles??'','ArtCraft/FilmCraft/filmcraft-cli.exe'),'filmcraft-cli'];
@@ -28,12 +27,19 @@ async function main(){
         const manifest={title:topic,width:3840,height:2160,fps:{num:60,den:1},frames:1800,tracks:[{type:'video',name:'본편',clips:[{color:'#101820',at:0,frames:1800}]},{type:'text',name:'제목',clips:[{text:topic,at:0,frames:1800}]}]};
         writeFileSync(join(folder,'episode.json'),JSON.stringify(manifest,null,2));
         console.log(resolve(folder));
-    }else if(command==='demo'){
-        const folder=args[0]??'work/rev-match';
+    }else if(command==='demo'||command==='gears'){
+        const episode=command==='demo'?'heel-toe':'rev-match';
+        const sample=join(root,'examples',episode);
+        const folder=args[0]??join('work',episode);
         fresh(folder);
         cpSync(sample,folder,{recursive:true});
-        const target=join(folder,'episode.json');
-        await assemble(cli,target,'my-edit.fcproj');
+        if(command==='demo'){
+            const copy=join(folder,'my-edit.fcproj');
+            cpSync(join(folder,'starter.fcproj'),copy);
+            console.log(resolve(copy));
+        }else{
+            await assemble(cli,join(folder,'episode.json'),'my-edit.fcproj');
+        }
     }else if(command==='assemble'){
         if(!args[0])throw Error('assemble episode.json [new.fcproj]');
         await assemble(cli,args[0],args[1]??'edit.fcproj');
@@ -42,7 +48,7 @@ async function main(){
         const r=spawnSync('ffprobe',['-v','error','-show_format','-show_streams','-of','json',resolve(args[0])],{stdio:'inherit'});
         if(r.status!==0)throw Error('FFprobe failed');
     }else{
-        console.log('Commands: doctor | demo [NEW_DIR] | new NEW_DIR TOPIC [FORMAT] | assemble MANIFEST [NEW.fcproj] | probe MEDIA');
+        console.log('Commands: doctor | demo [NEW_DIR] | gears [NEW_DIR] | new NEW_DIR TOPIC [FORMAT] | assemble MANIFEST [NEW.fcproj] | probe MEDIA');
         if(command)process.exitCode=1;
     }
 }
